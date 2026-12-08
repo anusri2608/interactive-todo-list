@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #fce7f3);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 25px;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #818cf8;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-weight: 600;
+}
+
+form button {
+    background: #818cf8;
+    color: white;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.filter {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.filter.active {
+    background: #818cf8;
+    color: white;
+}
+
+#list {
+    list-style: none;
+}
+
+#list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border-radius: 10px;
+    color: #334155;
+}
+
+#list li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+#list li.done span {
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+#list li button {
+    padding: 8px 10px;
+    font-size: 12px;
+    background: #e0e7ff;
+    color: #4338ca;
+}
+
+#list li button[data-action="delete"] {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+#count {
+    text-align: center;
+    color: #64748b;
+    margin: 20px 0;
+}
+
+#clear {
+    display: block;
+    margin: auto;
+    background: #fce7f3;
+    color: #be185d;
+}
+
+@media (max-width: 450px) {
+    .container {
+        padding: 22px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+}
